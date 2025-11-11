@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Tools</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="theme-toggle">🌙 الوضع الليلي</button>
+    <header>
+        <h1>🛠️ Smart Tools</h1>
+        <p>اختر أداة لتسهيل حياتك اليومية</p>
+    </header>
+    <main>
+        <section class="tool">
+            <h2>🔐 مولّد كلمات مرور</h2>
+            <label>طول الكلمة:</label>
+            <input type="number" id="length" value="12" min="4" max="50">
+
+            <button id="generate">توليد كلمة مرور</button>
+
+            <input type="text" id="password" readonly placeholder="كلمة المرور ستظهر هنا">
+
+            <button id="copy">📋 نسخ</button>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 OMAR M ALZBOON | تم الإنشاء بواسطة HTML + CSS + JS</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

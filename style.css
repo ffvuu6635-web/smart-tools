@@ -1,0 +1,145 @@
+/* إعدادات أساسية */
+* {
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background: linear-gradient(135deg, #74ebd5, #ACB6E5);
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    color: #333;
+}
+
+/* الهيدر */
+header {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+    padding: 30px 10px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+}
+
+/* القسم الرئيسي */
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: calc(100vh - 180px);
+}
+
+/* صندوق الأداة */
+.tool {
+    background: white;
+    width: 350px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.tool h2 {
+    margin-bottom: 15px;
+    color: #041c30;
+}
+
+/* الإدخالات والأزرار */
+input, button {
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #184870;
+    box-shadow: 0 0 5px rgba(0,120,215,0.3);
+}
+
+button {
+    background: #0e2e47;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #0a3f64;
+    transform: scale(1.03);
+}
+
+/* الفوتر */
+footer {
+    background: rgba(255, 255, 255, 0.2);
+    color: white;
+    padding: 15px;
+    backdrop-filter: blur(5px);
+    font-size: 0.9rem;
+    box-shadow: 0 -4px 10px rgba(0,0,0,0.2);
+}
+
+/* زر الوضع الليلي */
+#theme-toggle {
+    position: fixed;
+    top: -8px;
+    right: 20px;
+    background: rgba(255, 255, 255, 0.25);
+    border: none;
+    color: #fff;
+    padding: 6px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+    transition: all 0.3s ease;
+    z-index: 1000;
+}
+
+#theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* الوضع الليلي */
+body.dark-mode {
+    background: linear-gradient(135deg, #1e1e2f, #3a3a52);
+    color: #f5f5f5;
+}
+
+body.dark-mode header {
+    background: rgba(0, 0, 0, 0.3);
+    color: #f5f5f5;
+}
+
+body.dark-mode .tool {
+    background: #2c2c3c;
+    color: #f5f5f5;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+body.dark-mode button {
+    background: #102347;
+    color: #fff;
+}
+
+body.dark-mode button:hover {
+    background: #101e3b;
+}
+
+body.dark-mode footer {
+    background: rgba(0, 0, 0, 0.3);
+}
